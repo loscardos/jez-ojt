@@ -40,7 +40,7 @@ export function ProductTabs({ description, reviews, productId }: ProductTabsProp
             <TabsContent value="details" className="mt-1 md:mt-2">
                 <div className="flex flex-col gap-4">
                     {/* Title */}
-                    <div className="mt-1 flex items-center justify-between">
+                    <div className="mt-1 flex items-center justify-center sm:justify-between">
                         <h3 className="text-xl font-bold flex items-center gap-2">
                             Product Details
                         </h3>
